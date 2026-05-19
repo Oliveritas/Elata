@@ -1,9 +1,9 @@
 {
-  "name": "my-app",
+  "name": "elata",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "homepage": "https://Oliveritas.github.io/my-app",
+  "homepage": "https://Oliveritas.github.io/Elata",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
